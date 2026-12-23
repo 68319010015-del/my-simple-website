@@ -6,6 +6,7 @@ h1 {
     color: #007bff;
 }
 button {
+    padding: 10px 20px;
     background-color: #28a745;
     color: #fff;
     border: none;
